@@ -1,0 +1,11 @@
+C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\bin\Debug\net8.0\Ecommerce.Model.deps.json
+C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\bin\Debug\net8.0\Ecommerce.Model.dll
+C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\bin\Debug\net8.0\Ecommerce.Model.pdb
+C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\obj\Debug\net8.0\Ecommerce.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\obj\Debug\net8.0\Ecommerce.Model.AssemblyInfoInputs.cache
+C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\obj\Debug\net8.0\Ecommerce.Model.AssemblyInfo.cs
+C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\obj\Debug\net8.0\Ecommerce.Model.csproj.CoreCompileInputs.cache
+C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\obj\Debug\net8.0\Ecommerce.Model.dll
+C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\obj\Debug\net8.0\refint\Ecommerce.Model.dll
+C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\obj\Debug\net8.0\Ecommerce.Model.pdb
+C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\obj\Debug\net8.0\ref\Ecommerce.Model.dll

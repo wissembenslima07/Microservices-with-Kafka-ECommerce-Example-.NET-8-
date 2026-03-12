@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="E-commerce.ProductService/E-commerce.ProductService.csproj" />
+  <Project Path="E-commerce.web/E-commerce.web.csproj" />
+  <Project Path="Ecommerce.AppHost/Ecommerce.AppHost.csproj" />
+  <Project Path="Ecommerce.Model/Ecommerce.Model.csproj" />
+  <Project Path="Ecommerce.OrderService/Ecommerce.OrderService.csproj" />
+</Solution>
