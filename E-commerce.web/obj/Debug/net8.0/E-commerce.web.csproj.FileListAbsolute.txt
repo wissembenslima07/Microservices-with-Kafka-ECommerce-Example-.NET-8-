@@ -35,3 +35,4 @@ C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\refin
 C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\E-commerce.web.pdb
 C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\E-commerce.web.genruntimeconfig.cache
 C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\ref\E-commerce.web.dll
+C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\E-commerce.web.sourcelink.json

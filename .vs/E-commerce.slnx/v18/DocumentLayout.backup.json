@@ -3,36 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A00C5601-677D-4CBE-8ED2-B280F0AA98F1}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|c:\\users\\wissem-pc\\source\\repos\\e-commerce\\ecommerce.orderservice\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A00C5601-677D-4CBE-8ED2-B280F0AA98F1}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|solutionrelative:ecommerce.orderservice\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BFE5F43D-1E2F-7FDD-6613-3C3DBE6F9B8B}|E-commerce.web\\E-commerce.web.csproj|c:\\users\\wissem-pc\\source\\repos\\e-commerce\\e-commerce.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFE5F43D-1E2F-7FDD-6613-3C3DBE6F9B8B}|E-commerce.web\\E-commerce.web.csproj|solutionrelative:e-commerce.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A00C5601-677D-4CBE-8ED2-B280F0AA98F1}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|c:\\users\\wissem-pc\\source\\repos\\e-commerce\\ecommerce.orderservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{A00C5601-677D-4CBE-8ED2-B280F0AA98F1}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|solutionrelative:ecommerce.orderservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{BFE5F43D-1E2F-7FDD-6613-3C3DBE6F9B8B}|E-commerce.web\\E-commerce.web.csproj|c:\\users\\wissem-pc\\source\\repos\\e-commerce\\e-commerce.web\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFE5F43D-1E2F-7FDD-6613-3C3DBE6F9B8B}|E-commerce.web\\E-commerce.web.csproj|solutionrelative:e-commerce.web\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CE9805E5-BE0D-45F3-A516-1012789B1679}|E-commerce.ProductService\\E-commerce.ProductService.csproj|c:\\users\\wissem-pc\\source\\repos\\e-commerce\\e-commerce.productservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{CE9805E5-BE0D-45F3-A516-1012789B1679}|E-commerce.ProductService\\E-commerce.ProductService.csproj|solutionrelative:e-commerce.productservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{BFE5F43D-1E2F-7FDD-6613-3C3DBE6F9B8B}|E-commerce.web\\E-commerce.web.csproj|c:\\users\\wissem-pc\\source\\repos\\e-commerce\\e-commerce.web\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFE5F43D-1E2F-7FDD-6613-3C3DBE6F9B8B}|E-commerce.web\\E-commerce.web.csproj|solutionrelative:e-commerce.web\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A00C5601-677D-4CBE-8ED2-B280F0AA98F1}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|c:\\users\\wissem-pc\\source\\repos\\e-commerce\\ecommerce.orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A00C5601-677D-4CBE-8ED2-B280F0AA98F1}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|solutionrelative:ecommerce.orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BFE5F43D-1E2F-7FDD-6613-3C3DBE6F9B8B}|E-commerce.web\\E-commerce.web.csproj|c:\\users\\wissem-pc\\source\\repos\\e-commerce\\e-commerce.web\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFE5F43D-1E2F-7FDD-6613-3C3DBE6F9B8B}|E-commerce.web\\E-commerce.web.csproj|solutionrelative:e-commerce.web\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CE9805E5-BE0D-45F3-A516-1012789B1679}|E-commerce.ProductService\\E-commerce.ProductService.csproj|c:\\users\\wissem-pc\\source\\repos\\e-commerce\\e-commerce.productservice\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CE9805E5-BE0D-45F3-A516-1012789B1679}|E-commerce.ProductService\\E-commerce.ProductService.csproj|solutionrelative:e-commerce.productservice\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3BD5B518-BE39-F8C7-26CD-831CE78F16FE}|E-commerce.ProductService\\E-commerce.ProductService.csproj|c:\\users\\wissem-pc\\source\\repos\\e-commerce\\e-commerce.productservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3BD5B518-BE39-F8C7-26CD-831CE78F16FE}|E-commerce.ProductService\\E-commerce.ProductService.csproj|solutionrelative:e-commerce.productservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A00C5601-677D-4CBE-8ED2-B280F0AA98F1}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|c:\\users\\wissem-pc\\source\\repos\\e-commerce\\ecommerce.orderservice\\data\\orderdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A00C5601-677D-4CBE-8ED2-B280F0AA98F1}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|solutionrelative:ecommerce.orderservice\\data\\orderdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AEDE3811-576A-44D9-8304-A23A7AB35BA5}|Ecommerce.Model\\Ecommerce.Model.csproj|c:\\users\\wissem-pc\\source\\repos\\e-commerce\\ecommerce.model\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AEDE3811-576A-44D9-8304-A23A7AB35BA5}|Ecommerce.Model\\Ecommerce.Model.csproj|solutionrelative:ecommerce.model\\ordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CE9805E5-BE0D-45F3-A516-1012789B1679}|E-commerce.ProductService\\E-commerce.ProductService.csproj|c:\\users\\wissem-pc\\source\\repos\\e-commerce\\e-commerce.productservice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CE9805E5-BE0D-45F3-A516-1012789B1679}|E-commerce.ProductService\\E-commerce.ProductService.csproj|solutionrelative:e-commerce.productservice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C18F350D-8D2A-40F4-B297-1A39952A143F}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|c:\\users\\wissem-pc\\source\\repos\\e-commerce\\ecommerce.orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C18F350D-8D2A-40F4-B297-1A39952A143F}|Ecommerce.OrderService\\Ecommerce.OrderService.csproj|solutionrelative:ecommerce.orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -47,130 +39,79 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "OrderController.cs",
-              "DocumentMoniker": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\Ecommerce.OrderService\\Controllers\\OrderController.cs",
-              "RelativeDocumentMoniker": "Ecommerce.OrderService\\Controllers\\OrderController.cs",
-              "ToolTip": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\Ecommerce.OrderService\\Controllers\\OrderController.cs*",
-              "RelativeToolTip": "Ecommerce.OrderService\\Controllers\\OrderController.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA4AAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.web\\Program.cs",
+              "RelativeDocumentMoniker": "E-commerce.web\\Program.cs",
+              "ToolTip": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.web\\Program.cs",
+              "RelativeToolTip": "E-commerce.web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T03:02:13.278Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\Ecommerce.OrderService\\appsettings.json",
-              "RelativeDocumentMoniker": "Ecommerce.OrderService\\appsettings.json",
-              "ToolTip": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\Ecommerce.OrderService\\appsettings.json",
-              "RelativeToolTip": "Ecommerce.OrderService\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-12T02:47:25.596Z",
+              "WhenOpened": "2026-03-12T11:28:26.261Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\Ecommerce.OrderService\\Program.cs",
-              "RelativeDocumentMoniker": "Ecommerce.OrderService\\Program.cs",
-              "ToolTip": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\Ecommerce.OrderService\\Program.cs*",
-              "RelativeToolTip": "Ecommerce.OrderService\\Program.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAACPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T01:25:34.116Z",
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.web\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "E-commerce.web\\Components\\Routes.razor",
+              "ToolTip": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.web\\Components\\Routes.razor",
+              "RelativeToolTip": "E-commerce.web\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T11:23:55.568Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "OrderDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\Ecommerce.OrderService\\Data\\OrderDbContext.cs",
-              "RelativeDocumentMoniker": "Ecommerce.OrderService\\Data\\OrderDbContext.cs",
-              "ToolTip": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\Ecommerce.OrderService\\Data\\OrderDbContext.cs*",
-              "RelativeToolTip": "Ecommerce.OrderService\\Data\\OrderDbContext.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T02:41:15.47Z",
+              "DocumentIndex": 1,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.web\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "E-commerce.web\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.web\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "E-commerce.web\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T11:14:36.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Error.razor",
+              "DocumentMoniker": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.web\\Components\\Pages\\Error.razor",
+              "RelativeDocumentMoniker": "E-commerce.web\\Components\\Pages\\Error.razor",
+              "ToolTip": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.web\\Components\\Pages\\Error.razor",
+              "RelativeToolTip": "E-commerce.web\\Components\\Pages\\Error.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T11:10:49.328Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.ProductService\\Controllers\\ProductController.cs",
-              "RelativeDocumentMoniker": "E-commerce.ProductService\\Controllers\\ProductController.cs",
-              "ToolTip": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.ProductService\\Controllers\\ProductController.cs",
-              "RelativeToolTip": "E-commerce.ProductService\\Controllers\\ProductController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T02:12:33.758Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "OrderModel.cs",
-              "DocumentMoniker": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\Ecommerce.Model\\OrderModel.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Model\\OrderModel.cs",
-              "ToolTip": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\Ecommerce.Model\\OrderModel.cs",
-              "RelativeToolTip": "Ecommerce.Model\\OrderModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T01:36:58.978Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.ProductService\\Controllers\\WeatherForecastController.cs",
-              "RelativeDocumentMoniker": "E-commerce.ProductService\\Controllers\\WeatherForecastController.cs",
-              "ToolTip": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.ProductService\\Controllers\\WeatherForecastController.cs",
-              "RelativeToolTip": "E-commerce.ProductService\\Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T01:25:17.588Z",
-              "EditorCaption": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "Orientation": 0,
-      "VerticalTabListWidth": 256,
-      "FloatingWindowState": {
-        "Id": "a45c7f97-093f-4bcf-be0d-9e405162c753",
-        "Display": 0,
-        "X": 322,
-        "Y": 178,
-        "Width": 462,
-        "Height": 586,
-        "WindowState": 0
-      },
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 0,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.ProductService\\appsettings.json",
-              "RelativeDocumentMoniker": "E-commerce.ProductService\\appsettings.json",
-              "ToolTip": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.ProductService\\appsettings.json",
-              "RelativeToolTip": "E-commerce.ProductService\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAB5AAAAAAAAAA==",
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.ProductService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "E-commerce.ProductService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\E-commerce.ProductService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "E-commerce.ProductService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-12T01:55:11.523Z",
+              "WhenOpened": "2026-03-12T10:41:20.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\Ecommerce.OrderService\\Program.cs",
+              "RelativeDocumentMoniker": "Ecommerce.OrderService\\Program.cs",
+              "ToolTip": "C:\\Users\\Wissem-PC\\source\\repos\\E-commerce\\Ecommerce.OrderService\\Program.cs",
+              "RelativeToolTip": "Ecommerce.OrderService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T01:25:34.116Z",
               "EditorCaption": ""
             }
           ]

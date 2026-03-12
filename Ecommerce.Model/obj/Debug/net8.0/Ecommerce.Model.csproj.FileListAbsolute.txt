@@ -9,3 +9,4 @@ C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\obj\Debug\net8.0\Ecom
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\obj\Debug\net8.0\refint\Ecommerce.Model.dll
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\obj\Debug\net8.0\Ecommerce.Model.pdb
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\obj\Debug\net8.0\ref\Ecommerce.Model.dll
+C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.Model\obj\Debug\net8.0\Ecommerce.Model.sourcelink.json
