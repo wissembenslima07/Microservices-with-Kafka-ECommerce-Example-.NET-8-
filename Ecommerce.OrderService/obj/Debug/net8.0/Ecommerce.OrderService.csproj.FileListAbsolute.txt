@@ -29,7 +29,6 @@ C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.OrderService\obj\Debug\net8
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.OrderService\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.OrderService\obj\Debug\net8.0\staticwebassets.build.endpoints.json
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.OrderService\obj\Debug\net8.0\swae.build.ex.cache
-C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.OrderService\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.OrderService\obj\Debug\net8.0\Ecommerc.380D5EF5.Up2Date
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.OrderService\obj\Debug\net8.0\Ecommerce.OrderService.dll
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.OrderService\obj\Debug\net8.0\refint\Ecommerce.OrderService.dll
@@ -75,3 +74,4 @@ C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.OrderService\bin\Debug\net8
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.OrderService\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.OrderService\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.OrderService\obj\Debug\net8.0\Ecommerce.OrderService.sourcelink.json
+C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.OrderService\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

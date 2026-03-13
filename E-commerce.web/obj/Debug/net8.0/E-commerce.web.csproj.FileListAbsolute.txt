@@ -28,7 +28,6 @@ C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\stati
 C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
 C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\swae.build.ex.cache
-C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\E-commer.0357D310.Up2Date
 C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\E-commerce.web.dll
 C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\refint\E-commerce.web.dll
@@ -36,3 +35,4 @@ C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\E-com
 C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\E-commerce.web.genruntimeconfig.cache
 C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\ref\E-commerce.web.dll
 C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\E-commerce.web.sourcelink.json
+C:\Users\Wissem-PC\source\repos\E-commerce\E-commerce.web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

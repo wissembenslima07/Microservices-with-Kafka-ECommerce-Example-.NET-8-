@@ -121,3 +121,4 @@ C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.AppHost\obj\Debug\net8.0\re
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.AppHost\obj\Debug\net8.0\Ecommerce.AppHost.pdb
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.AppHost\obj\Debug\net8.0\Ecommerce.AppHost.genruntimeconfig.cache
 C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.AppHost\obj\Debug\net8.0\ref\Ecommerce.AppHost.dll
+C:\Users\Wissem-PC\source\repos\E-commerce\Ecommerce.AppHost\obj\Debug\net8.0\Ecommerce.AppHost.sourcelink.json
