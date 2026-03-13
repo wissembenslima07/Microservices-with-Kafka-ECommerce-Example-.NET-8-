@@ -16,5 +16,17 @@ namespace Ecommerce.OrderService.Controllers
             return await dbContext.Orders.ToListAsync();
 
         }
+
+        [HttpPost]
+        public  async Task<OrderModel> CreateOrder(OrderModel Order)
+        {
+            Order.OrderDate = DateTime.Now;
+            dbContext.Orders.Add(Order);
+            await dbContext.SaveChangesAsync();
+            return Order;
+
+
+        }
+                
     }
 }
