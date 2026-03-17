@@ -1,4 +1,5 @@
 using E_commerce.ProductService.Data;
+using E_commerce.ProductService.kafka;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -10,7 +11,7 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddDbContext<ProductDbContext>(options => options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
-
+builder.Services.AddHostedService<KafkaConsumer>();
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
